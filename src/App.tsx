@@ -190,7 +190,7 @@ export default function App() {
         target="2025-10-29T23:59:59+03:00"
         start="2025-09-27T00:00:00+03:00"
         ctaText="Apply for Grade 7-9"
-        ctaHref="https://admissions.pioneerschools.co.ke/"
+        ctaHref="https://www.pioneergroupofschools.co.ke/apply"
         heading="Grade 7-9 admissions close in"
       />
 

@@ -64,7 +64,7 @@ const JoinForm4: React.FC = () => (
         </p>
         <div className="text-center">
           <a
-            href="https://admissions.pioneerschools.co.ke/"
+            href="https://www.pioneergroupofschools.co.ke/apply"
             className="inline-block bg-[#E4AF23] text-[#093056] font-bold py-3 px-8 rounded-lg hover:bg-yellow-500 transition"
           >
             Join to Register
